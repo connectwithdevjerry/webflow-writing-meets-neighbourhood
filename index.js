@@ -5,6 +5,9 @@ const axios = require("axios");
 dotenv.config();
 
 const app = express();
+const cors = require("cors");
+
+app.use(cors());
 
 app.get("/api/cms", async (req, res) => {
   try {
